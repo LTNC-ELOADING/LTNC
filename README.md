@@ -1,4 +1,4 @@
-# LTOUCH N CONNECT v10.3
+# LTOUCH N CONNECT
 
 E-Loading & Bills Payment System with Thermal Receipt Printing
 
